@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videobakgrund</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <video autoplay muted loop class="video">
+        <source src="media/1211.mp4" type="video/mp4">
+    </video>
+    <main>
+        <section>
+            <h2>Hur skapade jag videon?</h2>
+
+            <p>Jag började med att filma en kort video med min mobiltelefon. Jag såg till att hålla mobilen stabil och att filma utan onödiga skakningar, eftersom videon skulle användas som bakgrund och inte får vara störande att titta på. När videon var inspelad överförde jag den till min dator och redigerade den. I redigeringen kortade jag ner videon, tog bort ljudet helt och exporterade den i ett videoformat som har bra stöd hos webbläsare, i detta fall MP4.</p>
+
+            <p>För att lägga in videon som bakgrund på webbsidan använde jag en HTML-video-tagg tillsammans med CSS som placerar videon bakom allt innehåll. Jag använde följande egenskaper:</p>
+
+            <ul>
+                <li>autoplay, muted och loop för att videon ska spelas automatiskt utan ljud och starta om vid slutet</li>
+                <li>CSS med position fixed, width: 100%, height: 100% och object-fit: cover för att videon ska täcka hela bakgrunden även vid olika skärmstorlekar</li>
+                <li>Ett innehållslager ovanpå videon via position: relative</li>
+            </ul>
+
+            <p>Den teknik jag använde mig utav hittade jag genom att söka efter guider om videobakgrunder. Källan jag använde var denna guide:</p>
+
+            <a href="https://www.w3schools.com/howto/howto_css_fullscreen_video.asp" target="_blank">W3Schools – Fullscreen Video Background</a>
+
+        </section>
+    </main>
+</body>
+</html>
